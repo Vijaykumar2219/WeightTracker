@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Personal Weight Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+    <h1>⚖️ Weight Tracker</h1>
+    <!-- Enter Data Section -->
+    <div class="card">
+        <h2>Enter Data</h2>
+        <label>Date</label>
+        <input 
+            type="date"
+            id="date"
+            disabled>
+        <label>Weight (kg)</label>
+        <input 
+            type="number"
+            id="weight"
+            placeholder="Enter weight"
+            step="0.1">
+        <label>Calories Burned</label>
+        <input 
+            type="number"
+            id="calories"
+            placeholder="Enter calories">
+        <button onclick="saveData()">
+            Save
+        </button>
+    </div>
+    <!-- Show Details Section -->
+    <div class="card">
+        <h2>Details</h2>
+        <button onclick="loadDetails()">
+            Show Details
+        </button>
+        <div class="table-container">
+            <table>
+                <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Weight</th>
+                    <th>Calories</th>
+                    <th>Reduced</th>
+                </tr>
+                </thead>
+                <tbody id="detailsTable">
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,100 @@
+/*
+=========================================
+Personal Weight Tracker
+style.css
+=========================================
+*/
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+body {
+    margin: 0;
+    background: #f2f2f7;
+    color: #333;
+}
+.container {
+    width: 95%;
+    max-width: 600px;
+    margin: 20px auto;
+}
+h1 {
+    text-align: center;
+    color: #007aff;
+}
+.card {
+    background: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+}
+h2 {
+    margin-top: 0;
+    color: #333;
+}
+label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+input:disabled {
+    background: #eee;
+}
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #007aff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+button:active {
+    transform: scale(0.98);
+}
+.table-container {
+    overflow-x: auto;
+    margin-top: 20px;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th {
+    background: #007aff;
+    color: white;
+}
+th, td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid #ddd;
+}
+tr:nth-child(even) {
+    background: #f8f8f8;
+}
+/*
+Mobile optimization for iPhone
+*/
+@media(max-width:480px){
+    h1 {
+        font-size: 26px;
+    }
+    .card {
+        padding: 15px;
+    }
+    input,
+    button {
+        font-size: 17px;
+    }
+}
